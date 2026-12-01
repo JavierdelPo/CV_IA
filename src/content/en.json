@@ -1,0 +1,342 @@
+{
+  "meta": {
+    "title": "Javier del Pozo Zapirain | Data Analyst",
+    "description": "Portfolio and professional profile of Javier del Pozo Zapirain, Data Analyst at Data Seed Metrics, Madrid."
+  },
+  "nav": {
+    "about": "About",
+    "experience": "Experience",
+    "matrix": "Impact Matrix",
+    "projects": "Projects",
+    "skills": "Skills",
+    "education": "Education",
+    "contact": "Contact",
+    "cvButton": "Download CV",
+    "askAi": "Ask AI"
+  },
+  "hero": {
+    "greeting": "Hi, I am",
+    "name": "Javier del Pozo Zapirain",
+    "role": "Data Analyst",
+    "company": "Data Seed Metrics",
+    "location": "Madrid, Spain",
+    "headline": "I analyze data to answer concrete business questions.",
+    "summary": "Marketing graduate and final-year Data Science student at ESIC University. Currently working on analytics and metrics at Data Seed Metrics.",
+    "ctaPrimary": "Get in touch",
+    "ctaSecondary": "View experience",
+    "downloadCv": "Download CV (PDF)"
+  },
+  "about": {
+    "title": "About Me",
+    "subtitle": "Dual background in marketing and data science",
+    "paragraphs": [
+      "I hold a Bachelor's Degree in Marketing from ESIC University and I am currently in the final year of the Advanced Degree in Data Science (evening schedule). I connect business context with analytical rigor.",
+      "I work as a Data Analyst at Data Seed Metrics. Previously, I was Event Operations Lead at Executive Forum España, where I coordinated roughly 16 monthly business forums with corporate leaders from healthcare, pharmaceuticals, security, and sustainability sectors.",
+      "I am structured, reliable, and committed to continuous learning. Outside work, I play football, enjoy photography, reading, and cinema, and regularly participate in community volunteering."
+    ],
+    "details": {
+      "locationLabel": "Location",
+      "locationValue": "Pozuelo de Alarcón, Madrid, Spain",
+      "statusLabel": "Current Role",
+      "statusValue": "Data Analyst at Data Seed Metrics",
+      "languagesLabel": "Languages",
+      "languagesValue": "Spanish (Native), English (B2)",
+      "interestsLabel": "Interests",
+      "interestsValue": "Football, photography, reading, cinema"
+    }
+  },
+  "experience": {
+    "title": "Professional Experience",
+    "subtitle": "Demonstrated record in data analytics and operations",
+    "present": "Present",
+    "roles": [
+      {
+        "id": "data-seed",
+        "role": "Data Analyst",
+        "company": "Data Seed Metrics",
+        "period": "Present",
+        "location": "Madrid",
+        "description": "Metrics analysis, dataset structuring, and analytical support for business decisions.",
+        "points": [
+          "Tracking and analyzing core business performance indicators.",
+          "Preparing and validating datasets for consistency.",
+          "Collaborating with stakeholders to interpret operational trends."
+        ],
+        "skills": ["Microsoft Power BI", "Microsoft Excel", "Data Analysis"]
+      },
+      {
+        "id": "executive-forum",
+        "role": "Event Operations Lead",
+        "company": "Executive Forum España",
+        "period": "March 2025 – June 2026",
+        "location": "Madrid",
+        "description": "Executive conferences and corporate training entity covering medical, pharma, security, and environmental sectors.",
+        "points": [
+          "Organized and coordinated approximately 16 events per month (briefings and roundtables).",
+          "Negotiated venue agreements with hotels and event locations.",
+          "Sourced and confirmed high-level speakers through direct outreach.",
+          "Provided on-site operational management during live events.",
+          "Managed social media channels: advance notices, session recaps, and event photography."
+        ],
+        "skills": ["Operations management", "Negotiation", "Speaker coordination", "Social media", "Microsoft Office"]
+      },
+      {
+        "id": "profesor",
+        "role": "Private Academic Tutor",
+        "company": "Independent Tutoring",
+        "period": "Continuous",
+        "location": "Madrid",
+        "description": "Individualized academic tutoring.",
+        "points": [
+          "Private tutoring for university, Baccalaureate, and secondary school students.",
+          "Structured study methods and customized curriculum support."
+        ],
+        "skills": ["Communication", "Pedagogical planning", "Problem-solving"]
+      },
+      {
+        "id": "monitor",
+        "role": "Camp Counselor & Football Coach",
+        "company": "Asociación Cultural Torcal / MIF Fátima",
+        "period": "2018 – 2025",
+        "location": "Various",
+        "description": "Youth leadership and sports coaching.",
+        "points": [
+          "Camp counselor with Asociación Cultural Torcal (2018, 2020–2023, and 2025).",
+          "Football coach at the MIF Fátima international tournament (2023)."
+        ],
+        "skills": ["Group leadership", "Teamwork", "Crisis resolution"]
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Interactive Impact Matrix",
+    "subtitle": "Direct mapping between tools and where I have used them",
+    "hint": "Click any skill or role to reveal its verified real-world connection.",
+    "viewAll": "View all",
+    "selectedSkill": "Selected Skill",
+    "selectedExperience": "Selected Role"
+  },
+  "projects": {
+    "title": "Projects & Case Work",
+    "subtitle": "Real data and operational case studies",
+    "filters": {
+      "all": "All",
+      "data": "Data Analytics",
+      "operations": "Operations & Events",
+      "academic": "Academic"
+    },
+    "modal": {
+      "overview": "Overview",
+      "responsibilities": "Responsibilities & Execution",
+      "tools": "Tools Applied",
+      "outcomes": "Results & Insights",
+      "close": "Close dialog",
+      "repoLink": "Repository / Document"
+    },
+    "items": [
+      {
+        "id": "proj-metrics",
+        "title": "Operational Dashboards & Metrics",
+        "category": "data",
+        "shortDescription": "Data modeling and reporting with Microsoft Power BI and Excel at Data Seed Metrics.",
+        "fullDescription": "Building analytical reports and performance dashboards to track operational indicators, ensuring business decisions rely on clean, validated data.",
+        "tools": ["Microsoft Power BI", "Microsoft Excel", "Data Modeling"],
+        "points": [
+          "Data structuring and schema relationships across diverse sources.",
+          "Clear visual reporting without unnecessary decorative metrics.",
+          "Data validation to maintain numerical consistency."
+        ],
+        "repoUrl": "TODO"
+      },
+      {
+        "id": "proj-events",
+        "title": "End-to-End Operations for 16 Monthly Forums",
+        "category": "operations",
+        "shortDescription": "Venue logistics, executive speaker outreach, and social media coverage for Executive Forum España.",
+        "fullDescription": "Comprehensive scheduling and execution of informative breakfasts and roundtables tailored for corporate directors across regulated industries.",
+        "tools": ["Microsoft Excel", "Microsoft PowerPoint", "Social Media Management", "Outreach Calls"],
+        "points": [
+          "Contracting hotel venues and conference centers across Madrid.",
+          "Direct communication and schedule coordination with guest speakers.",
+          "Live event assistance and post-event analytical summaries."
+        ],
+        "repoUrl": "TODO"
+      },
+      {
+        "id": "proj-datascience",
+        "title": "Applied Data Science Coursework (ESIC)",
+        "category": "academic",
+        "shortDescription": "Practical statistical analysis, data cleaning, and predictive modeling in the Advanced Degree.",
+        "fullDescription": "Applied projects undertaken during the Advanced Degree in Data Science at ESIC University, addressing practical quantitative problems.",
+        "tools": ["Python", "Microsoft Power BI", "Applied Statistics", "Claude", "ChatGPT"],
+        "points": [
+          "Handling missing values and statistical outliers in raw datasets.",
+          "Exploratory data analysis to uncover underlying data patterns.",
+          "Leveraging modern AI assistants for code auditing and optimization."
+        ],
+        "repoUrl": "TODO"
+      }
+    ]
+  },
+  "skills": {
+    "title": "Skills & Tooling",
+    "subtitle": "Technologies and competencies I apply daily",
+    "categories": [
+      {
+        "name": "Data Analytics & Business Intelligence",
+        "items": [
+          {
+            "name": "Microsoft Power BI",
+            "level": "Advanced",
+            "context": "Data modeling, DAX queries, and dashboard development."
+          },
+          {
+            "name": "Microsoft Excel",
+            "level": "Advanced",
+            "context": "Pivot tables, advanced modeling, and quantitative checks."
+          }
+        ]
+      },
+      {
+        "name": "Executive Communication & Reporting",
+        "items": [
+          {
+            "name": "Microsoft PowerPoint",
+            "level": "Advanced",
+            "context": "Executive slide decks and visual data presentation."
+          },
+          {
+            "name": "Microsoft Word",
+            "level": "Advanced",
+            "context": "Technical reports and process documentation."
+          }
+        ]
+      },
+      {
+        "name": "AI Tooling & Workflows",
+        "items": [
+          {
+            "name": "Claude",
+            "level": "Daily use",
+            "context": "Text analysis, coding support, and prompt structuring."
+          },
+          {
+            "name": "ChatGPT",
+            "level": "Daily use",
+            "context": "Research support, drafting, and technical queries."
+          }
+        ]
+      },
+      {
+        "name": "Languages",
+        "items": [
+          {
+            "name": "Spanish",
+            "level": "Native",
+            "context": "Native language."
+          },
+          {
+            "name": "English",
+            "level": "B2",
+            "context": "Professional written and spoken proficiency."
+          }
+        ]
+      }
+    ]
+  },
+  "education": {
+    "title": "Education & Background",
+    "subtitle": "Academic credentials and community service",
+    "items": [
+      {
+        "degree": "Advanced Degree in Data Science",
+        "institution": "ESIC University",
+        "status": "In progress (Final year)",
+        "details": "Evening schedule (17:00 – 22:00). Data science, statistical modeling, and data pipelines.",
+        "period": "Current"
+      },
+      {
+        "degree": "Bachelor's Degree in Marketing",
+        "institution": "ESIC University",
+        "status": "Graduated",
+        "details": "Market strategy, business analytics, and marketing communications.",
+        "period": "Graduated"
+      },
+      {
+        "degree": "Baccalaureate (High School)",
+        "institution": "Fomento Fundación / Colegio Retamar",
+        "status": "Completed",
+        "details": "Primary through 1st Year Baccalaureate at Colegio Retamar; 2nd Year Baccalaureate at Fomento Fundación.",
+        "period": "Completed"
+      }
+    ],
+    "volunteeringTitle": "Volunteering & Community Service",
+    "volunteering": [
+      {
+        "organization": "Caritas Food Bank",
+        "role": "Coordinator",
+        "period": "2020 – 2022",
+        "description": "Led food collection and regional distribution campaigns during the final two years."
+      },
+      {
+        "organization": "Asociación Cultural Torcal & Parroquia Santa María de Caná",
+        "role": "Work Camp Volunteer",
+        "period": "Asturias (2017), Vigo (2018), Burgos (2021)",
+        "description": "Church restoration and care for individuals with disabilities."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Feel free to reach out for inquiries or collaboration",
+    "emailLabel": "Email address",
+    "emailAddress": "jdelpozozapirain@gmail.com",
+    "copied": "Copied to clipboard!",
+    "copyEmail": "Copy address",
+    "linkedInLabel": "LinkedIn Profile",
+    "linkedInUrl": "https://www.linkedin.com/in/javier-del-pozo-zapirain-5a3127295",
+    "githubLabel": "GitHub",
+    "githubUrl": "TODO",
+    "form": {
+      "name": "Full name",
+      "namePlaceholder": "Your name",
+      "email": "Email address",
+      "emailPlaceholder": "you@email.com",
+      "subject": "Subject",
+      "subjectPlaceholder": "What is this regarding?",
+      "message": "Message",
+      "messagePlaceholder": "Write your message here...",
+      "send": "Send message",
+      "sending": "Sending...",
+      "success": "Thank you for reaching out. I will get back to you shortly.",
+      "error": "Failed to prepare message. You can contact me directly at jdelpozozapirain@gmail.com",
+      "errors": {
+        "nameRequired": "Please enter your name.",
+        "emailInvalid": "Please provide a valid email address.",
+        "subjectRequired": "Please enter a subject.",
+        "messageRequired": "Please write a message."
+      }
+    }
+  },
+  "aiAssistant": {
+    "triggerButton": "Ask about my profile",
+    "modalTitle": "Javier's Profile Assistant",
+    "modalSubtitle": "Strictly grounded in verified CV data",
+    "inputPlaceholder": "Ask a question about Javier (e.g., what is his current role?)...",
+    "sendButton": "Ask",
+    "disclaimer": "This assistant responds solely using verified, official data from Javier del Pozo Zapirain's CV.",
+    "suggestedQuestions": [
+      "What is Javier's current role and company?",
+      "What degrees did he study and where?",
+      "What is his experience with Power BI and Excel?",
+      "What did he do at Executive Forum España?"
+    ],
+    "unknownFallback": "This information is not part of Javier's verified CV data. You can ask him directly at jdelpozozapirain@gmail.com.",
+    "offlineModeNotice": "Local direct search active (instant responses from the knowledge base)."
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "designedFor": "Javier del Pozo Zapirain — Data Analyst",
+    "backToTop": "Back to top"
+  }
+}

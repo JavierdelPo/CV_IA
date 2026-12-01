@@ -1,0 +1,342 @@
+{
+  "meta": {
+    "title": "Javier del Pozo Zapirain | Data Analyst",
+    "description": "Portfolio y perfil profesional de Javier del Pozo Zapirain, Data Analyst en Data Seed Metrics, Madrid."
+  },
+  "nav": {
+    "about": "Sobre mí",
+    "experience": "Experiencia",
+    "matrix": "Matriz de impacto",
+    "projects": "Proyectos",
+    "skills": "Habilidades",
+    "education": "Formación",
+    "contact": "Contacto",
+    "cvButton": "Descargar CV",
+    "askAi": "Preguntar a la IA"
+  },
+  "hero": {
+    "greeting": "Hola, soy",
+    "name": "Javier del Pozo Zapirain",
+    "role": "Data Analyst",
+    "company": "Data Seed Metrics",
+    "location": "Madrid, España",
+    "headline": "Analizo datos para responder preguntas de negocio concretas.",
+    "summary": "Graduado en Marketing y estudiante de último año de Data Science en ESIC University. Actualmente trabajo en análisis de métricas en Data Seed Metrics.",
+    "ctaPrimary": "Contactar conmigo",
+    "ctaSecondary": "Ver experiencia",
+    "downloadCv": "Descargar CV (PDF)"
+  },
+  "about": {
+    "title": "Sobre mí",
+    "subtitle": "Formación dual en marketing y ciencia de datos",
+    "paragraphs": [
+      "Soy graduado en Marketing por ESIC University y actualmente curso el último año del Título Superior en Data Science en turno de tarde. Combino la visión de negocio con el análisis técnico de datos.",
+      "Trabajo como Data Analyst en Data Seed Metrics. Anteriormente fui Responsable de Eventos en Executive Forum España, donde gestioné la operativa y seguimiento de unos 16 eventos mensuales con empresas de sectores regulados.",
+      "Me considero una persona trabajadora, ordenada y con capacidad de aprendizaje continuo. Fuera del trabajo practico fútbol, fotografía, lectura y cine, y participo activamente en voluntariado."
+    ],
+    "details": {
+      "locationLabel": "Ubicación",
+      "locationValue": "Pozuelo de Alarcón, Madrid",
+      "statusLabel": "Puesto actual",
+      "statusValue": "Data Analyst en Data Seed Metrics",
+      "languagesLabel": "Idiomas",
+      "languagesValue": "Español (nativo), Inglés (B2)",
+      "interestsLabel": "Intereses",
+      "interestsValue": "Fútbol, fotografía, lectura, cine"
+    }
+  },
+  "experience": {
+    "title": "Experiencia profesional",
+    "subtitle": "Trayectoria contrastada en análisis y gestión",
+    "present": "Actualidad",
+    "roles": [
+      {
+        "id": "data-seed",
+        "role": "Data Analyst",
+        "company": "Data Seed Metrics",
+        "period": "Actualidad",
+        "location": "Madrid",
+        "description": "Análisis de métricas, estructuración de datos y soporte analítico a decisiones de negocio.",
+        "points": [
+          "Análisis y seguimiento de métricas clave de rendimiento.",
+          "Preparación y validación de conjuntos de datos.",
+          "Colaboración con equipos de negocio para interpretar tendencias."
+        ],
+        "skills": ["Microsoft Power BI", "Microsoft Excel", "Análisis de datos"]
+      },
+      {
+        "id": "executive-forum",
+        "role": "Responsable de Eventos",
+        "company": "Executive Forum España",
+        "period": "Marzo 2025 – Junio 2026",
+        "location": "Madrid",
+        "description": "Entidad de eventos y formación para empresas de sectores médico, farmacéutico, seguridad y medioambiental.",
+        "points": [
+          "Planificación y organización de unos 16 eventos al mes (desayunos informativos y mesas redondas).",
+          "Negociación de acuerdos con hoteles y otras ubicaciones.",
+          "Captación y coordinación de ponentes mediante llamadas directas.",
+          "Asistencia y apoyo presencial durante la celebración de los eventos.",
+          "Gestión de redes sociales: convocatorias previas, resúmenes de contenidos y fotografías posteriores."
+        ],
+        "skills": ["Gestión operativa", "Negociación", "Coordinación de ponentes", "Redes sociales", "Microsoft Office"]
+      },
+      {
+        "id": "profesor",
+        "role": "Profesor Particular",
+        "company": "Docencia independiente",
+        "period": "Trayectoria continua",
+        "location": "Madrid",
+        "description": "Refuerzo académico personalizado.",
+        "points": [
+          "Clases particulares a estudiantes universitarios, de Bachillerato y de ESO.",
+          "Planificación de temarios y técnicas de estudio adaptadas a cada alumno."
+        ],
+        "skills": ["Comunicación", "Planificación pedagógica", "Resolución de problemas"]
+      },
+      {
+        "id": "monitor",
+        "role": "Monitor y Entrenador",
+        "company": "Asociación Cultural Torcal / MIF Fátima",
+        "period": "2018 – 2025",
+        "location": "Varios",
+        "description": "Liderazgo de grupos y actividades deportivas.",
+        "points": [
+          "Monitor de campamentos con la Asociación Cultural Torcal (2018, 2020–2023 y 2025).",
+          "Entrenador de fútbol en el campeonato internacional MIF Fátima (2023)."
+        ],
+        "skills": ["Liderazgo de grupos", "Trabajo en equipo", "Gestión de imprevistos"]
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Matriz interactiva de impacto",
+    "subtitle": "Relación directa entre herramientas y dónde las he aplicado",
+    "hint": "Haz clic en una habilidad o en una experiencia para ver su correspondencia real.",
+    "viewAll": "Mostrar todo",
+    "selectedSkill": "Habilidad seleccionada",
+    "selectedExperience": "Experiencia seleccionada"
+  },
+  "projects": {
+    "title": "Proyectos y casos de trabajo",
+    "subtitle": "Iniciativas reales basadas en datos y operaciones",
+    "filters": {
+      "all": "Todos",
+      "data": "Análisis de datos",
+      "operations": "Operaciones y eventos",
+      "academic": "Académicos"
+    },
+    "modal": {
+      "overview": "Resumen",
+      "responsibilities": "Responsabilidades y tareas",
+      "tools": "Herramientas utilizadas",
+      "outcomes": "Resultados y aprendizajes",
+      "close": "Cerrar modal",
+      "repoLink": "Repositorio / Documento"
+    },
+    "items": [
+      {
+        "id": "proj-metrics",
+        "title": "Cuadros de mando y métricas operativas",
+        "category": "data",
+        "shortDescription": "Modelado de datos y visualización con Microsoft Power BI y Excel en Data Seed Metrics.",
+        "fullDescription": "Desarrollo de cuadros de mando e informes analíticos para monitorizar indicadores de negocio, facilitando el acceso a datos fiables y contrastados.",
+        "tools": ["Microsoft Power BI", "Microsoft Excel", "Modelado de datos"],
+        "points": [
+          "Estructuración de tablas y relaciones entre fuentes de datos.",
+          "Diseño de visualizaciones claras sin sobrecarga de métricas secundarias.",
+          "Validación rigurosa de consistencia numérica en los informes."
+        ],
+        "repoUrl": "TODO"
+      },
+      {
+        "id": "proj-events",
+        "title": "Gestión operativa de 16 eventos mensuales",
+        "category": "operations",
+        "shortDescription": "Coordinación logística, ponentes y cobertura en redes para Executive Forum España.",
+        "fullDescription": "Planificación y ejecución integral de desayunos informativos y mesas redondas dirigidas a directivos de sectores médico, farmacéutico, seguridad y medioambiente.",
+        "tools": ["Microsoft Excel", "Microsoft PowerPoint", "Gestión de Redes Sociales", "Llamadas de captación"],
+        "points": [
+          "Gestión de acuerdos con sedes hoteleras y espacios en Madrid.",
+          "Contacto directo y coordinación de agendas con ponentes de alto nivel.",
+          "Cobertura presencial y redacción de resúmenes posteriores para redes."
+        ],
+        "repoUrl": "TODO"
+      },
+      {
+        "id": "proj-datascience",
+        "title": "Proyectos aplicados de Data Science (ESIC)",
+        "category": "academic",
+        "shortDescription": "Prácticas de análisis estadístico, preparación de datos y modelos predictivos en el Título Superior.",
+        "fullDescription": "Trabajos prácticos desarrollados durante el Título Superior en Data Science en ESIC University, orientados a la resolución de problemas reales de analítica.",
+        "tools": ["Python", "Microsoft Power BI", "Estadística aplicada", "Claude", "ChatGPT"],
+        "points": [
+          "Limpieza y tratamiento de valores atípicos y nulos en bases de datos.",
+          "Visualización exploratoria de datos para identificar patrones.",
+          "Apoyo en herramientas de IA para revisión y optimización de código."
+        ],
+        "repoUrl": "TODO"
+      }
+    ]
+  },
+  "skills": {
+    "title": "Habilidades y herramientas",
+    "subtitle": "Herramientas que domino y utilizo en mi trabajo diario",
+    "categories": [
+      {
+        "name": "Análisis y Visualización de Datos",
+        "items": [
+          {
+            "name": "Microsoft Power BI",
+            "level": "Avanzado",
+            "context": "Modelado de datos, DAX y creación de paneles interactivos."
+          },
+          {
+            "name": "Microsoft Excel",
+            "level": "Avanzado",
+            "context": "Tablas dinámicas, fórmulas avanzadas y análisis numérico."
+          }
+        ]
+      },
+      {
+        "name": "Productividad y Documentación",
+        "items": [
+          {
+            "name": "Microsoft PowerPoint",
+            "level": "Avanzado",
+            "context": "Presentaciones ejecutivas estructuradas y síntesis visual."
+          },
+          {
+            "name": "Microsoft Word",
+            "level": "Avanzado",
+            "context": "Redacción de informes técnicos y documentación."
+          }
+        ]
+      },
+      {
+        "name": "Inteligencia Artificial y Flujos Modernos",
+        "items": [
+          {
+            "name": "Claude",
+            "level": "Uso diario",
+            "context": "Análisis de textos, asistencia en código y documentación."
+          },
+          {
+            "name": "ChatGPT",
+            "level": "Uso diario",
+            "context": "Generación de ideas, resolución de consultas y soporte técnico."
+          }
+        ]
+      },
+      {
+        "name": "Idiomas",
+        "items": [
+          {
+            "name": "Español",
+            "level": "Nativo",
+            "context": "Lengua materna."
+          },
+          {
+            "name": "Inglés",
+            "level": "B2",
+            "context": "Capacidad de comunicación profesional hablada y escrita."
+          }
+        ]
+      }
+    ]
+  },
+  "education": {
+    "title": "Formación académica",
+    "subtitle": "Estudios universitarios y compromiso social",
+    "items": [
+      {
+        "degree": "Título Superior en Data Science",
+        "institution": "ESIC University",
+        "status": "En curso (último año)",
+        "details": "Turno de tarde, de 17:00 a 22:00. Ciencia de datos, analítica y modelos.",
+        "period": "Actualidad"
+      },
+      {
+        "degree": "Grado en Marketing",
+        "institution": "ESIC University",
+        "status": "Graduado",
+        "details": "Estrategia comercial, investigación de mercados y comunicación.",
+        "period": "Graduado"
+      },
+      {
+        "degree": "Bachillerato",
+        "institution": "Fomento Fundación / Colegio Retamar",
+        "status": "Completado",
+        "details": "De Primaria a 1.º de Bachillerato en Colegio Retamar; 2.º de Bachillerato en Fomento Fundación.",
+        "period": "Completado"
+      }
+    ],
+    "volunteeringTitle": "Voluntariado y servicio comunitario",
+    "volunteering": [
+      {
+        "organization": "Banco de Alimentos con Cáritas",
+        "role": "Coordinador",
+        "period": "2020 – 2022",
+        "description": "Coordinación durante los dos últimos años en campañas de recogida y distribución de alimentos."
+      },
+      {
+        "organization": "Asociación Cultural Torcal & Parroquia Santa María de Caná",
+        "role": "Voluntario en campos de trabajo",
+        "period": "Asturias (2017), Vigo (2018), Burgos (2021)",
+        "description": "Reforma de iglesias y cuidado presencial de personas con discapacidad."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contacto",
+    "subtitle": "¿Tienes alguna propuesta o quieres conectar?",
+    "emailLabel": "Correo electrónico",
+    "emailAddress": "jdelpozozapirain@gmail.com",
+    "copied": "¡Copiado al portapapeles!",
+    "copyEmail": "Copiar dirección",
+    "linkedInLabel": "Perfil de LinkedIn",
+    "linkedInUrl": "https://www.linkedin.com/in/javier-del-pozo-zapirain-5a3127295",
+    "githubLabel": "GitHub",
+    "githubUrl": "TODO",
+    "form": {
+      "name": "Nombre completo",
+      "namePlaceholder": "Tu nombre",
+      "email": "Correo electrónico",
+      "emailPlaceholder": "tu@email.com",
+      "subject": "Asunto",
+      "subjectPlaceholder": "¿De qué quieres hablar?",
+      "message": "Mensaje",
+      "messagePlaceholder": "Escribe aquí tu mensaje...",
+      "send": "Enviar mensaje",
+      "sending": "Enviando...",
+      "success": "Gracias por tu mensaje. Me pondré en contacto contigo pronto.",
+      "error": "Hubo un error al preparar el envío. Puedes escribirme directamente a jdelpozozapirain@gmail.com",
+      "errors": {
+        "nameRequired": "Por favor, introduce tu nombre.",
+        "emailInvalid": "Por favor, introduce un correo electrónico válido.",
+        "subjectRequired": "Por favor, especifica un asunto.",
+        "messageRequired": "Por favor, redacta tu mensaje."
+      }
+    }
+  },
+  "aiAssistant": {
+    "triggerButton": "Preguntar sobre mi perfil",
+    "modalTitle": "Asistente sobre el perfil de Javier",
+    "modalSubtitle": "Respuestas basadas estrictamente en su CV y datos verificados",
+    "inputPlaceholder": "Pregunta algo sobre Javier (ej. ¿cuál es su puesto actual?)...",
+    "sendButton": "Preguntar",
+    "disclaimer": "Este asistente consulta únicamente información oficial contrastada de Javier del Pozo Zapirain.",
+    "suggestedQuestions": [
+      "¿Cuál es el rol actual de Javier y en qué empresa?",
+      "¿Qué titulación universitaria tiene y qué está estudiando?",
+      "¿Qué experiencia tiene con Microsoft Power BI y Excel?",
+      "¿Qué funciones realizaba en Executive Forum España?"
+    ],
+    "unknownFallback": "Esa información no figura en los datos verificados del CV de Javier. Si deseas consultárselo directamente, puedes escribirle a jdelpozozapirain@gmail.com.",
+    "offlineModeNotice": "Búsqueda directa local activa (respuestas directas desde la base de conocimientos)."
+  },
+  "footer": {
+    "rights": "Todos los derechos reservados.",
+    "designedFor": "Javier del Pozo Zapirain — Data Analyst",
+    "backToTop": "Volver arriba"
+  }
+}
